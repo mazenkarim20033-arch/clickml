@@ -1,14 +1,14 @@
 # ClickML
 
-**Build a predictive model without writing code.** Put in your data, pick the column you want predicted and press Train. ClickML tries the algorithms for you, checks whether the model is only memorising, and gives you something you can use straight away.
+**Build a predictive model without writing code.** Pick your data, choose the column you want predicted and press Train. ClickML tries the algorithms for you, checks whether the model is only memorising, and gives you something you can use straight away.
 
-**[Try it free](https://clickml.mazen-karim-20033.workers.dev)** · no install, no account, and your data never leaves your browser.
+**[Try the free demo](https://clickml.mazen-karim-20033.workers.dev)** · no install and no account. It runs entirely in your browser, on sample datasets.
 
 ![Building a pipeline on the ClickML canvas](img/flow.jpg)
 
 ## Three steps
 
-1. **Pick your data.** Upload a CSV or start with a sample.
+1. **Pick your data.** A CSV file. The online demo comes with sample datasets.
 2. **Pick what to predict.** A yes/no, a category or a number. ClickML works out which.
 3. **Press Train.** It compares algorithms, keeps the best and says how far to trust it.
 
@@ -64,7 +64,7 @@ Python, FastAPI, pandas, scikit-learn, XGBoost and LightGBM on the back; React, 
 
 ## Limits
 
-The first visit downloads about 35 MB. The free edition is held in the tab's memory, so it suits small and medium tables and clears when you close it. "Easy and fast" is what it is designed for; I have not run a user study or timed it against other tools.
+The first visit downloads about 35 MB. The public demo works with sample datasets only; uploading your own is turned off there. It is held in the tab's memory and clears when you close it. "Easy and fast" is what it is designed for; I have not run a user study or timed it against other tools.
 
 ## Source code
 
